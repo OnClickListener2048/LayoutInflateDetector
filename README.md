@@ -104,3 +104,7 @@ LayoutDetector.detectDelayedLoadableLayouts(
 - 依赖反射读取 `LayoutInflater` 的 `mFactory2` / `mFactory` 字段，不同 ROM 或未来 Android 版本可能变化；如果字段读取失败，会回退为直接创建 View 并继续检测。
 - `GONE` / `INVISIBLE` 只是「可能被延迟显示」的启发式判断，无法确认后续是否真的会显示。
 - 因为无法从 `Factory2` 拿到当前布局的资源 ID，记录里的根布局信息以当前 View 的 ID/类名代替；需要准确布局名时请使用 `detectDelayedLoadableLayouts(...)` 手动传入。
+
+## License
+
+MIT — see [LICENSE](LICENSE).
